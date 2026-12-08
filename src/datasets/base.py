@@ -85,7 +85,6 @@ class DynamicalSystem(ABC):
             np.ndarray: Array of energy values at each step, shape (n_steps,).
         """
         return np.array([self.hamiltonian(s) for s in trajectory])
-        #return self.hamiltonian(trajectory) # This implementation is vectorized for efficiency. For very long trajectories, this Python-level loop can be a performance bottleneck. A more efficient, "NumPy-native" approach e.g. vectorization pushes the loop down into NumPy's optimized C code.
 
     def validate_state(self, state: np.ndarray) -> np.ndarray:
         """

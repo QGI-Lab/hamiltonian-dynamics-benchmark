@@ -2,18 +2,7 @@ import numpy as np
 
 
 def verlet(f, tspan, y0, n):
-    """Velocity-Verlet (Stormer-Verlet / leapfrog) for separable Hamiltonians H = T(p) + V(q).
-
-    Explicit, symplectic, second order, ONE force evaluation per step (the force from the
-    end of a step is reused in the next one). Use it for large systems where the implicit
-    midpoint rule (a nonlinear solve per step) is too expensive.
-
-    Works with any `f(t, y) -> [dq/dt, dp/dt]` for state y = [q, p] when dq/dt depends only on p
-    and dp/dt only on q (e.g. pendulum, mass-spring, Henon-Heiles, N-body, Lennard-Jones).
-    It is NOT valid for non-separable H such as the double pendulum.
-
-    Returns t [n+1], y [n+1, 2*dof] like `midpoint`.
-    """
+    
     y0 = np.asarray(y0, dtype=float).ravel()
     h = len(y0) // 2
     dt = (tspan[1] - tspan[0]) / float(n)

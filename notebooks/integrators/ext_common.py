@@ -9,6 +9,75 @@ from src.datasets.integrators import midpoint, verlet
 from src.integrators.explicit_extended_space import tao, pihajoki, tao_step, pihajoki_step
 from src.integrators.semiexplicit_extended_space import semiexplicit, _compose, _strang, to_qpxy
 
+# ============================================================================
+# PROTOCOL 
+# ============================================================================
+STAB_DRIFT_TOL = 0.1                  # worst-case max_t|dH|/(1+|H0|)
+STAB_GAP_TOL = 0.1                    # worst-case max_t||copy1-copy2||/(1+||y0||), extended methods
+STAB_TOL_SENS = (1e-2, 1e-1, 1.0)     # drift tolerances of the sensitivity table
+TIMING = dict(repeats=3, n_traj_single=3)
+
+FAIL_LOG, CTX = [], {}                # CTX = {system, model, seed, stage}
+
+def log_failure(status, name, msg="", **kw):
+    FAIL_LOG.append(dict(**CTX, method=name, status=status, msg=str(msg)[:200], **kw))
+
+def stability_flags(finite, drift_rel_max, gap_rel_max=None, jo_nfail=None, drift_tol=None, gap_tol=None):
+    drift_tol = STAB_DRIFT_TOL if drift_tol is None else drift_tol
+    gap_tol = STAB_GAP_TOL if gap_tol is None else gap_tol
+    ok = bool(finite) and np.isfinite(drift_rel_max) and drift_rel_max < drift_tol
+    if gap_rel_max is not None:
+        ok = ok and np.isfinite(gap_rel_max) and gap_rel_max < gap_tol
+    if jo_nfail is not None:
+        ok = ok and jo_nfail == 0
+    return bool(ok)
+
+def worst_drift_rel(H_fn, traj, Y0):          # worst trajectory, not the median
+    dr = _clean(energy_drift(H_fn, traj)).max(axis=1)
+    return float(np.max(dr / (1.0 + np.abs(H_fn(np.asarray(Y0, float))))))
+
+def worst_gap_rel(r, Y0, d):                  # None for non-extended methods
+    if r.get("ext") is None:
+        return None
+    P = ext_split(r["ext"]["Z"], len(Y0), d)
+    gap = np.linalg.norm(ext_physical(P, "copy1") - ext_physical(P, "copy2"), axis=2)
+    return float(np.max(_clean(gap).max(axis=1) / (1.0 + np.linalg.norm(Y0, axis=1))))
+
+def hmax_from_sweep(pts, drift_tol=None, gap_tol=None):   # largest h such that all smaller h are stable
+    hmax = np.nan
+    for p in sorted(pts, key=lambda p: p["h"]):
+        if p["finite"] and stability_flags(True, p["drift_rel"], p.get("gap_rel"), p.get("jo_nfail"), drift_tol, gap_tol):
+            hmax = p["h"]
+        else:
+            break
+    return hmax
+
+def _secs(r):
+    if r["status"] != "ok":
+        raise RuntimeError(r["status"])
+    return r["seconds"]
+
+def time_method(name, omega, Y0, d, T, n, f_of_N, f_single, mode="single"):
+    """Wall-clock only, seconds PER TRAJECTORY. mode='single': one trajectory at a time for EVERY method;
+    mode='batch': all N stacked (Midpoint/Verlet cannot batch and still loop). f_of_N(k) -> field for k trajectories.
+    A run that is not 'ok' (exception, NaN, J-O not converged) gets no timing."""
+    Y0 = np.asarray(Y0, float); N = len(Y0); k = min(TIMING["n_traj_single"], N)
+    def once():
+        if mode == "single":
+            return float(np.mean([_secs(run_method(name, omega, Y0[i:i+1], d, T, n, f_of_N(1), f_single))
+                                  for i in range(k)]))
+        return _secs(run_method(name, omega, Y0, d, T, n, f_of_N(N), f_single)) / N
+    stage = CTX.get("stage"); CTX["stage"] = "timing"
+    try:
+        nw = min(n, 3)
+        run_method(name, omega, Y0[:1], d, T * nw / n, nw, f_of_N(1), f_single)    # warm-up
+        ts = [once() for _ in range(TIMING["repeats"])]
+    except Exception as e:
+        return dict(seconds_per_traj=np.nan, seconds_min=np.nan, mode=mode, failed=True, status=str(e))
+    finally:
+        CTX["stage"] = stage
+    return dict(seconds_per_traj=float(np.median(ts)), seconds_min=float(np.min(ts)), mode=mode, failed=False, status="ok")
+
 # ----------------------------------------------------------------------------
 # Flat batched representation: N trajectories -> [q_all, p_all]
 # ----------------------------------------------------------------------------
@@ -38,19 +107,18 @@ def oracle_field_batched(system, N, d):
     return f
 
 
-def solve_reference(f_flat, Y0, d, T, n, rtol, atol, fallbacks=((1e-8, 1e-8),)):
-    # tight DOP853 solve on the same time grid -> (N, n+1, 2d); loosen tolerances if it fails
+def solve_reference(f_flat, Y0, d, T, n, rtol, atol, fallbacks=()):
     last = None
-    for rt, at in ((rtol, atol), *fallbacks):
-        sol = solve_ivp(
-            f_flat, (0.0, T), stack(Y0, d), method="DOP853",
-            t_eval=np.linspace(0.0, T, n + 1), rtol=rt, atol=at,
-        )
+    for k, (rt, at) in enumerate(((rtol, atol), *fallbacks)):
+        sol = solve_ivp(f_flat, (0.0, T), stack(Y0, d), method="DOP853",
+                        t_eval=np.linspace(0.0, T, n + 1), rtol=rt, atol=at)
         if sol.success:
+            if k > 0:
+                log_failure("reference_loosened", "DOP853", f"{rtol:g}/{atol:g} -> {rt:g}/{at:g}", T=T, n=n)
             return unstack(sol.y.T, len(Y0), d)
         last = sol.message
+    log_failure("reference_failed", "DOP853", last, T=T, n=n)
     raise RuntimeError(last)
-
 
 class Counted:
     # counts field evaluations (weight = number of trajectories one call evaluates)
@@ -102,22 +170,15 @@ def integrate_ext(name, omega, f, y0, T, n, stats=None, **jo_override):
 
 
 def run_method(name, omega, Y0, d, T, n, f_flat, f_single):
-    # -> dict(traj=(N, n+1, 2d), seconds, evals = field evaluations per trajectory-step,
-    #         ext = dict(Z, stats) for extended-space methods else None)
-    Y0 = np.asarray(Y0, float)
-    N = len(Y0)
+    Y0 = np.asarray(Y0, float); N = len(Y0)
     t0 = time.perf_counter()
     try:
         ext = None
         if name in SINGLE:
             cs = Counted(f_single)
-            traj = np.stack(
-                [SINGLE[name](cs, (0.0, T), y0, n)[1] for y0 in Y0]
-            )
-            evals = cs.n
+            traj = np.stack([SINGLE[name](cs, (0.0, T), y0, n)[1] for y0 in Y0]); evals = cs.n
         else:
-            cf = Counted(f_flat, weight=N)
-            flat0 = stack(Y0, d)
+            cf = Counted(f_flat, weight=N); flat0 = stack(Y0, d)
             if name in EXT_NAMES:
                 st = {}
                 y = integrate_ext(name, omega, cf, flat0, T, n, stats=st)
@@ -125,12 +186,20 @@ def run_method(name, omega, Y0, d, T, n, f_flat, f_single):
             else:
                 _, y = BATCHED[name](cf, (0.0, T), flat0, n)
             traj, evals = unstack(y, N, d), cf.n
-        return dict(traj=traj, seconds=time.perf_counter() - t0, evals=evals / (N * n), ext=ext)
+        sec = time.perf_counter() - t0
+        status = "ok"
+        if not np.isfinite(traj).all():
+            status = "nonfinite"
+        elif ext is not None and ext["stats"].get("n_not_converged", 0):
+            status = "jo_not_converged"
+        if status != "ok":
+            log_failure(status, name, n=n, T=T)
+        return dict(traj=traj, seconds=sec, evals=evals / (N * n), ext=ext, status=status)
     except Exception as e:
-        print(f"   [{name}] failed: {type(e).__name__}: {e}")
-        return dict(traj=None, seconds=np.nan, evals=np.nan, ext=None)
-
-
+        log_failure("exception", name, f"{type(e).__name__}: {e}", n=n, T=T)
+        return dict(traj=None, seconds=np.nan, evals=np.nan, ext=None, status="exception")
+    
+    
 def run_all(methods, *args):
     return {
         label: run_method(name, omega, *args)

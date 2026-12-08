@@ -15,28 +15,12 @@ class MassSpringSystem(DynamicalSystem):
         dpdt = -k * q
         return np.array([dqdt, dpdt])
 
-    #def dynamics(self, t: float, state: np.ndarray) -> np.ndarray:
-        #self.validate_state(state)
-        #q, p = np.split(state, 2, axis=-1)
-        #k, m = self.params['k'], self.params['m']
-        #dqdt = p / m
-        #dpdt = -k * q
-        #return np.hstack([dqdt, dpdt]).squeeze()
-
     def hamiltonian(self, state: np.ndarray) -> float:
         q, p = state
         k, m = self.params['k'], self.params['m']
         kinetic = (p**2) / (2 * m)
         potential = k * (q ** 2) / 2
         return kinetic + potential
-
-    #def hamiltonian(self, state: np.ndarray) -> float:
-        #self.validate_state(state)
-        #q, p = np.split(state, 2, axis=-1)
-        #k, m = self.params['k'], self.params['m']
-        #kinetic = (p**2) / (2 * m)
-        #potential = k * (q**2) / 2
-        #return (kinetic + potential).squeeze()
 
     def generate_initial_conditions(self, n_trajectories: int, seed: Optional[int] = None) -> np.ndarray:
         rng = np.random.default_rng(seed)

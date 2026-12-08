@@ -4,20 +4,6 @@ from ...base import DynamicalSystem
 
 
 class KeplerProblem(DynamicalSystem):
-    """Kepler problem: one body in the inverse-square field of a fixed centre (unit mass).
-
-    State [q (dim), p (dim)], dim = 2 (state_dim 4, planar) or 3 (state_dim 6).
-
-        H = |p|^2 / 2  -  mu / |q|                      (separable: Verlet is valid)
-
-    Besides H, the flow conserves the angular momentum L = q x p and the Runge-Lenz vector
-    A = p x L - mu q/|q|  (see `invariants`). Numerical methods that are not symplectic show
-    energy drift and a spurious precession of the orbit, i.e. a rotating A.
-
-    The potential is singular at q = 0. Initial conditions are bound ellipses whose
-    pericentre a(1 - e) is at least a_min (1 - ecc_max), so orbits stay away from the singularity.
-    Orbits are sampled uniformly in mean anomaly (not in time, i.e. not biased to the apocentre).
-    """
 
     default_integrator = "verlet"
 
@@ -89,8 +75,7 @@ class KeplerProblem(DynamicalSystem):
         return E
 
     def generate_initial_conditions(self, n_trajectories: int, seed: Optional[int] = None) -> np.ndarray:
-        """Bound elliptic orbits: semi-major axis a ~ U(a_range), eccentricity e ~ U(0, ecc_max),
-        uniform mean anomaly, random orientation (a rotation in 2D, a random rotation in 3D)."""
+
         rng = np.random.default_rng(seed)
         n, mu = n_trajectories, self.mu
         a = rng.uniform(*self.params["a_range"], size=n)

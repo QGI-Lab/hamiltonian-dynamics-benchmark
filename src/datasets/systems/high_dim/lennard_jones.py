@@ -4,27 +4,7 @@ from ...base import DynamicalSystem
 
 
 class LennardJonesFluid(DynamicalSystem):
-    """Lennard-Jones fluid: N identical particles in a periodic cubic box (3D), NVE.
-
-    Reduced units: sigma = epsilon = mass = 1 (time unit ~ 2.2 ps for argon).
-    State [q (3N), p (3N)] with particle-major layout [x1,y1,z1,x2,...| px1,py1,pz1,...].
-
-        H = sum |p_i|^2 / 2  +  sum_{i<j} V(r_ij),        r_ij by the minimum-image convention
-
-    V is the *shifted-force* Lennard-Jones potential: V(r) = u(r) - u(rc) - u'(rc)(r - rc) for
-    r < rc and 0 beyond. Both V and its force are continuous at the cutoff, so H is smooth,
-    energy is conserved well, and the dynamics are exactly Hamilton's equations of this H.
-
-    Positions are UNWRAPPED: an atom that crosses the box face keeps increasing its
-    coordinate instead of reappearing on the other side (the force uses the nearest periodic
-    image, so the physics is identical, and trajectories stay continuous like the pendulum
-    angle). H is invariant under shifting any q_i by the box length L.
-
-    Defaults are the classic liquid state: density 0.8442, T = 1.0, N = 4 n_cells^3 = 108.
-    Initial conditions are equilibrated liquid snapshots (nearly equal total energy, zero total
-    momentum). Use dt <= 0.005; the energy error of Verlet scales as dt^2.
-    """
-
+    
     default_integrator = "verlet"
 
     def __init__(self, n_cells: int = 3, density: float = 0.8442, temperature: float = 1.0,

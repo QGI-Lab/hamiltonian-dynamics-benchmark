@@ -4,24 +4,7 @@ from ...base import DynamicalSystem
 
 
 class ChargedParticleMagneticTrap(DynamicalSystem):
-    """Charged particle (unit mass and charge) in a uniform magnetic field B e_z and a confining
-    central potential V(r) = k r^2 / 2 + lam r^4 / 4.
-
-    State [q (dim), p (dim)] with dim = 2 (state_dim 4) or 3 (state_dim 6). IMPORTANT: p is the
-    CANONICAL momentum, not the velocity: in the symmetric gauge A(q) = (B/2)(-y, x, 0),
-
-        pi = p - A(q)                       (mechanical momentum = velocity, dq/dt = pi)
-        H  = |pi|^2 / 2 + V(|q|)           (non-separable: H contains the cross term p . A)
-
-    so Verlet is invalid. Equations of motion:
-        dq/dt = pi,    dp_x/dt = (B/2) pi_y - V'_x,    dp_y/dt = -(B/2) pi_x - V'_y,   dp_z/dt = -V'_z
-    (equivalent to the Lorentz force: d pi_x/dt = B pi_y - V'_x, d pi_y/dt = -B pi_x - V'_y).
-
-    V is axisymmetric, so the canonical angular momentum J_z = x p_y - y p_x is conserved
-    (see `invariants`). Orbits are bounded because V is confining. The cyclotron frequency is B,
-    so the step size must resolve 2 pi / B (and sqrt(k)).
-    """
-
+    
     default_integrator = "midpoint"
 
     def __init__(self, dim: int = 2, B: float = 2.0, k: float = 1.0, lam: float = 0.5,

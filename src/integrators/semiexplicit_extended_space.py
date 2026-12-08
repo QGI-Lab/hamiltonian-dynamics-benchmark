@@ -118,7 +118,7 @@ def semiexplicit(f, tspan, y0, n, order=2, composition="triple_jump", tol=1e-12,
                 break
             mu_new = mu - step
             zh_new, fv_new = eval_f(zeta, mu_new); n_phi += 1
-            if solver == "broyden":                          # "good" Broyden, inverse update
+            if solver == "broyden":                          
                 dm, df = mu_new - mu, fv_new - fv
                 Hdf = H @ df
                 denom = dm @ Hdf

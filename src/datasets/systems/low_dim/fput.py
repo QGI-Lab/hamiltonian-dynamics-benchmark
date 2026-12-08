@@ -4,17 +4,6 @@ from ...base import DynamicalSystem
 
 
 class FermiPastaUlamTsingou(DynamicalSystem):
-    """Fermi–Pasta–Ulam–Tsingou chain with m stiff + (m+1) soft springs (GNI, Section I.5.1).
-
-    2m unit masses on a line, fixed walls at both ends, alternating soft (nonlinear) and
-    stiff (linear) springs. State [q_1..q_2m, p_1..p_2m], dimension 4m (m=3 -> 12).
-
-        H = 1/2 sum p_i^2  +  omega^2/4 * sum_{i=1..m} (q_2i - q_2i-1)^2          (stiff springs)
-                           +  sum_{j=0..m} (q_2j+1 - q_2j)^4,   q_0 = q_2m+1 = 0   (soft, nonlinear)
-
-    For large omega the stiff springs oscillate fast and exchange energy very slowly: the
-    quantities I_j = 1/2 ydot_j^2 + omega^2/2 y_j^2 (see `stiff_energies`) are nearly conserved.
-    """
 
     def __init__(self, m: int = 3, omega: float = 50.0, ic_mode: str = "canonical",
                  ic_noise: float = 0.05, box: float = 2.1):
@@ -80,12 +69,6 @@ class FermiPastaUlamTsingou(DynamicalSystem):
         return self._from_smooth(x, y, vx, vy)
 
     def generate_initial_conditions(self, n_trajectories: int, seed: Optional[int] = None) -> np.ndarray:
-        """ic_mode='canonical': the GNI initial state plus Gaussian noise of size ic_noise,
-        applied in the smooth coordinates (y scaled by 1/omega, so the stiff-spring energy is
-        perturbed by an amount comparable to the other modes). ic_noise=0 -> exact GNI state.
-
-        ic_mode='uniform': q, p ~ U(-box, box) (hypercube sampling). With large omega these
-        states carry huge stiff-spring energy (~omega^2); use omega of order 1 for this mode."""
         rng = np.random.default_rng(seed)
         m, w, dim = self.params["m"], self.params["omega"], self.state_dim
         if self.params["ic_mode"] == "uniform":

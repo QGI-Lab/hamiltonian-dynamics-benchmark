@@ -4,14 +4,6 @@ from ...base import DynamicalSystem
 
 
 class HenonHeiles(DynamicalSystem):
-    """Hénon–Heiles system (2 degrees of freedom), state [q1, q2, p1, p2].
-
-        H = (p1² + p2²)/2 + (q1² + q2²)/2 + lam * (q1² q2 - q2³/3)
-
-    A classic non-integrable benchmark: for small energy the motion is regular, and it
-    becomes increasingly chaotic as E grows. Orbits stay bounded only for
-    E < E_esc = 1 / (6 lam²) (= 1/6 for lam = 1); above that they can escape to infinity.
-    """
 
     def __init__(self, lam: float = 1.0, energy_range: Tuple[float, float] = (0.02, 0.15)):
         e_min, e_max = energy_range
@@ -43,13 +35,7 @@ class HenonHeiles(DynamicalSystem):
         return 0.5 * (p1 ** 2 + p2 ** 2) + self._potential(q1, q2)
 
     def generate_initial_conditions(self, n_trajectories: int, seed: Optional[int] = None) -> np.ndarray:
-        """Sample states on prescribed energy levels E ~ U(energy_range).
 
-        q1, q2 and p1 are drawn from a small box, E is drawn from energy_range, and p2 is
-        solved from H = E:   p2² = 2(E - V(q)) - p1²   (sign of p2 chosen at random).
-        Draws with p2² < 0 are rejected. The box lies inside the bounded basin of the
-        potential, so every orbit stays bounded.
-        """
         rng = np.random.default_rng(seed)
         e_min, e_max = self.params["energy_range"]
         s = 1.0 / self.params["lam"]                       # keeps the geometry for lam != 1

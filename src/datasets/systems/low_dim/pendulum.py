@@ -3,23 +3,12 @@ from typing import Dict, Optional
 from ...base import DynamicalSystem
 
 class SimplePendulum(DynamicalSystem):
-    """Simple Pendulum in Hamiltonian form: H = p²/(2mL²) + mgL(1-cos(q))"""
 
     def __init__(self, g: float = 9.81, L: float = 1.0, m: float = 1.0):
         super().__init__("Simple Pendulum", 2, g=g, L=L, m=m)
 
-    #def dynamics(self, t: float, state: np.ndarray) -> np.ndarray:
-    #    q, p = state
-    #    m, g, L = self.params["m"], self.params["g"], self.params["L"]
-    #    dqdt = p / (m * L**2)
-    #    dpdt = -m * g * L * np.sin(q)
-    #    return np.array([dqdt, dpdt])
-
     def dynamics(self, t: float, state: np.ndarray) -> np.ndarray:
-        '''
-        As it is currently written, the dynamics method is designed to work on a single state vector at a time.
-        It will raise an error if we pass it a batch of states (e.g., an array of shape (100, 2)).
-        '''
+        
         self.validate_state(state) # Good practice
         q, p = np.split(state, 2, axis=-1) #  We can use np.split(state, 2, axis=-1) to unpack q and p. This works whether state is (2,) or (N, 2)
         m, g, L = self.params["m"], self.params["g"], self.params["L"]
@@ -27,12 +16,6 @@ class SimplePendulum(DynamicalSystem):
         dpdt = -m * g * L * np.sin(q)
         return np.hstack([dqdt, dpdt]).squeeze() # np.hstack correctly reassembles the results
 
-    #def hamiltonian(self, state: np.ndarray) -> float:
-    #    q, p = state
-    #    m, g, L = self.params["m"], self.params["g"], self.params["L"]
-    #    kinetic = p**2 / (2 * m * L**2)
-    #    potential = m * g * L * (1 - np.cos(q))
-    #    return kinetic + potential
 
     def hamiltonian(self, state: np.ndarray) -> float:
         self.validate_state(state)

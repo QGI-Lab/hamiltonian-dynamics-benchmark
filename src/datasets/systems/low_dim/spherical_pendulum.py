@@ -4,27 +4,6 @@ from ...base import DynamicalSystem
 
 
 class SphericalPendulum(DynamicalSystem):
-    """Spherical pendulum: a point mass on a rigid rod of length l, free to move on a sphere.
-
-    Coordinates: theta = polar angle measured from the DOWNWARD vertical (theta = 0 is the
-    stable equilibrium), phi = azimuth. State [theta, phi, p_theta, p_phi], dimension 4.
-
-        H = p_theta^2 / (2 m l^2)  +  p_phi^2 / (2 m l^2 sin^2 theta)  -  m g l cos(theta)
-
-    The kinetic term depends on the position theta (a configuration-dependent metric), so H is
-    NOT separable and Verlet is invalid. phi is cyclic, so p_phi (= L_z) is conserved; note it
-    is conserved EXACTLY by every integrator in these coordinates (dp_phi/dt = 0), so it is not
-    a useful discriminating diagnostic here: use the energy, the phase-space area and the
-    behaviour of theta.
-
-    The coordinates are singular at the poles (theta = 0 and pi). With p_phi != 0 the centrifugal
-    barrier keeps theta away from both poles, and initial conditions are rejection-sampled so
-    that the whole orbit stays at least `pole_margin` radians away from them. Orbits with
-    p_phi = 0 (planar swings through the pole) are deliberately excluded.
-
-    The sign convention is the one of heyoka's spherical-pendulum example (-m g l cos theta);
-    other references measure theta from the upward vertical and write +m g l cos theta.
-    """
 
     default_integrator = "midpoint"
 

@@ -3,7 +3,6 @@ from typing import Dict, Optional
 from ...base import DynamicalSystem
 
 class CoupledOscillators(DynamicalSystem):
-    """N Coupled Harmonic Oscillators with nearest-neighbor coupling"""
 
     def __init__(self, n=3, k=1.0, k_coupling=0.1, m=1.0):
         super().__init__(f"{n} Coupled Oscillators", 2*n,
