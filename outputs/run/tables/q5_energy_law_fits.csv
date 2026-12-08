@@ -1,0 +1,34 @@
+system,source,method,nominal,n_bounded,n_secular,amp_order,amp_const,rate_order,rate_const
+coupled_oscillators,HNN,RK4,4,0,4,,,4.641256655537374,0.006074533455032273
+coupled_oscillators,HNN,Midpoint,2,2,0,,,,
+coupled_oscillators,HNN,GL-2,4,2,0,,,,
+coupled_oscillators,HNN,Pihajoki (mean),2,5,0,2.0606207512921677,0.04898735027063836,,
+coupled_oscillators,HNN,Tao-4,4,5,0,5.626640217789258,0.6502425504263117,,
+coupled_oscillators,HNN,J-O-2,2,2,0,,,,
+coupled_oscillators,true,RK4,4,0,4,,,4.641570839095265,0.0060434594062566864
+coupled_oscillators,true,Midpoint,2,0,3,,,3.361494195213741,2.902495890728359e-13
+coupled_oscillators,true,GL-2,4,0,3,,,3.506612819793881,1.150791851694963e-13
+coupled_oscillators,true,Pihajoki (mean),2,5,0,2.0596610114876825,0.04884075742577828,,
+coupled_oscillators,true,Tao-4,4,4,0,50.83964309450254,7.127619443145599e+20,,
+coupled_oscillators,true,J-O-2,2,0,2,,,,
+double_pendulum,HNN,RK4,4,1,4,,,3.557861846874682,8.973693711177669
+double_pendulum,HNN,Midpoint,2,2,0,,,,
+double_pendulum,HNN,GL-2,4,2,0,,,,
+double_pendulum,HNN,Pihajoki (mean),2,4,0,1.9634158532416142,12.681803051912047,,
+double_pendulum,HNN,Tao-4,4,4,1,0.021462372053935124,19.59270323825628,,
+double_pendulum,true,RK4,4,1,4,,,3.578428916959496,9.53684318879563
+double_pendulum,true,Midpoint,2,1,0,,,,
+double_pendulum,true,GL-2,4,1,0,,,,
+double_pendulum,true,Pihajoki (mean),2,4,0,1.9106472740073244,11.328433586234452,,
+henon_heiles,HNN,RK4,4,0,5,,,4.037749509411117,0.0001969661416089164
+henon_heiles,HNN,Midpoint,2,3,0,1.988318094096605,0.001162534444125071,,
+henon_heiles,HNN,GL-2,4,3,0,5.026996302994884,0.0001042905551087113,,
+henon_heiles,HNN,Pihajoki (mean),2,5,0,2.008891079289399,0.00817786626662848,,
+henon_heiles,HNN,Tao-4,4,4,1,5.631134128220192,0.024324383660524685,,
+henon_heiles,HNN,J-O-2,2,1,0,,,,
+henon_heiles,true,RK4,4,0,5,,,4.038952217432181,0.00019799642790361953
+henon_heiles,true,Midpoint,2,3,0,1.9771783703906656,0.0010051035128775833,,
+henon_heiles,true,GL-2,4,3,0,4.432948752673902,6.899534435649258e-05,,
+henon_heiles,true,Pihajoki (mean),2,5,0,2.00864248065861,0.008173594592139519,,
+henon_heiles,true,Tao-4,4,3,0,4.29436032370032,0.007385140974080476,,
+henon_heiles,true,J-O-2,2,1,0,,,,

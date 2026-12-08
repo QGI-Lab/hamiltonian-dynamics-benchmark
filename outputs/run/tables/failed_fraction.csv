@@ -1,0 +1,10 @@
+system,model,GL-2,J-O-2,J-O-4,Midpoint,Pihajoki (copy 1),Pihajoki (mean),RK4,Tao-2,Tao-4
+coupled_oscillators,GeoHNN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coupled_oscillators,HNN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+coupled_oscillators,true,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+double_pendulum,GeoHNN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2,0.2
+double_pendulum,HNN,0.0,0.0,0.0,0.2,0.0,0.0,0.0,0.0,0.0
+double_pendulum,true,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.2
+henon_heiles,GeoHNN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+henon_heiles,HNN,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+henon_heiles,true,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

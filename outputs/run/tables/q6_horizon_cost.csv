@@ -1,0 +1,91 @@
+,system,source,method,brel,cost,T_visible,T_run,censored,T_plot
+0,coupled_oscillators,HNN,GL-2,6,6.1308,0.0,1000.0,False,0.0
+1,coupled_oscillators,HNN,GL-2,10,62.711999999999996,0.0,1000.0,False,0.0
+2,coupled_oscillators,HNN,GL-2,16,36.47696,inf,1000.0,True,1000.0
+3,coupled_oscillators,HNN,GL-2,25,36.660000000000004,inf,1000.0,True,1000.0
+4,coupled_oscillators,HNN,GL-2,40,43.68,inf,1000.0,True,1000.0
+5,coupled_oscillators,HNN,J-O-2,6,8.2836,0.0,1000.0,False,0.0
+6,coupled_oscillators,HNN,J-O-2,10,8.562000000000001,0.0,1000.0,False,0.0
+7,coupled_oscillators,HNN,J-O-2,16,10.456800000000001,0.0,1000.0,False,0.0
+8,coupled_oscillators,HNN,J-O-2,25,114.27840000000002,26.1026102610261,1000.0,False,26.1026102610261
+9,coupled_oscillators,HNN,J-O-2,40,67.9764,inf,1000.0,True,1000.0
+10,coupled_oscillators,HNN,Midpoint,6,4.215,0.0,1000.0,False,0.0
+11,coupled_oscillators,HNN,Midpoint,10,50.5,0.0,1000.0,False,0.0
+12,coupled_oscillators,HNN,Midpoint,16,31.2075,inf,1000.0,True,1000.0
+13,coupled_oscillators,HNN,Midpoint,25,30.7115,inf,1000.0,True,1000.0
+14,coupled_oscillators,HNN,Midpoint,40,36.0,inf,1000.0,True,1000.0
+15,coupled_oscillators,HNN,Pihajoki (mean),6,7.2,0.5555555555555556,1000.0,False,0.5555555555555556
+16,coupled_oscillators,HNN,Pihajoki (mean),10,12.0,0.6666666666666666,1000.0,False,0.6666666666666666
+17,coupled_oscillators,HNN,Pihajoki (mean),16,19.2,0.8333333333333334,1000.0,False,0.8333333333333334
+18,coupled_oscillators,HNN,Pihajoki (mean),25,30.0,1.3333333333333333,1000.0,False,1.3333333333333333
+19,coupled_oscillators,HNN,Pihajoki (mean),40,48.0,inf,1000.0,True,1000.0
+20,coupled_oscillators,HNN,RK4,6,7.2,0.5555555555555556,1000.0,False,0.5555555555555556
+21,coupled_oscillators,HNN,RK4,10,12.0,5.666666666666666,1000.0,False,5.666666666666666
+22,coupled_oscillators,HNN,RK4,16,19.2,60.208333333333336,1000.0,False,60.208333333333336
+23,coupled_oscillators,HNN,RK4,25,30.0,533.8666666666667,1000.0,False,533.8666666666667
+24,coupled_oscillators,HNN,RK4,40,48.0,inf,1000.0,True,1000.0
+25,coupled_oscillators,HNN,Tao-4,6,7.2,1.6666666666666667,1000.0,False,1.6666666666666667
+26,coupled_oscillators,HNN,Tao-4,10,12.0,1.0,1000.0,False,1.0
+27,coupled_oscillators,HNN,Tao-4,16,19.2,0.625,1000.0,False,0.625
+28,coupled_oscillators,HNN,Tao-4,25,30.0,0.4,1000.0,False,0.4
+29,coupled_oscillators,HNN,Tao-4,40,48.0,11.0,1000.0,False,11.0
+30,double_pendulum,HNN,GL-2,6,11.8976,0.0,200.0,False,0.0
+31,double_pendulum,HNN,GL-2,10,109.3872,0.0,200.0,False,0.0
+32,double_pendulum,HNN,GL-2,16,210.34,0.0,200.0,False,0.0
+33,double_pendulum,HNN,GL-2,25,144.248,0.26666666666666666,200.0,False,0.26666666666666666
+34,double_pendulum,HNN,GL-2,40,138.70479999999998,0.3333333333333333,200.0,False,0.3333333333333333
+35,double_pendulum,HNN,J-O-2,6,21.342,0.0,200.0,False,0.0
+36,double_pendulum,HNN,J-O-2,10,21.486000000000004,0.0,200.0,False,0.0
+37,double_pendulum,HNN,J-O-2,16,36.336000000000006,0.0,200.0,False,0.0
+38,double_pendulum,HNN,J-O-2,25,77.424,0.0,200.0,False,0.0
+39,double_pendulum,HNN,J-O-2,40,374.616,0.0,200.0,False,0.0
+40,double_pendulum,HNN,Midpoint,6,11.27,0.0,200.0,False,0.0
+41,double_pendulum,HNN,Midpoint,10,41.415,0.0,200.0,False,0.0
+42,double_pendulum,HNN,Midpoint,16,183.7825,0.0,200.0,False,0.0
+43,double_pendulum,HNN,Midpoint,25,113.415,0.16,200.0,False,0.16
+44,double_pendulum,HNN,Midpoint,40,112.5075,0.2,200.0,False,0.2
+45,double_pendulum,HNN,Pihajoki (mean),6,18.0,0.2222222222222222,200.0,False,0.2222222222222222
+46,double_pendulum,HNN,Pihajoki (mean),10,30.0,0.26666666666666666,200.0,False,0.26666666666666666
+47,double_pendulum,HNN,Pihajoki (mean),16,48.0,0.25,200.0,False,0.25
+48,double_pendulum,HNN,Pihajoki (mean),25,75.0,0.26666666666666666,200.0,False,0.26666666666666666
+49,double_pendulum,HNN,Pihajoki (mean),40,120.0,0.36666666666666664,200.0,False,0.36666666666666664
+50,double_pendulum,HNN,RK4,6,18.0,0.2222222222222222,200.0,False,0.2222222222222222
+51,double_pendulum,HNN,RK4,10,30.0,0.4,200.0,False,0.4
+52,double_pendulum,HNN,RK4,16,48.0,1.0833333333333333,200.0,False,1.0833333333333333
+53,double_pendulum,HNN,RK4,25,75.0,11.040000000000001,200.0,False,11.040000000000001
+54,double_pendulum,HNN,RK4,40,120.0,99.36666666666666,200.0,False,99.36666666666666
+55,double_pendulum,HNN,Tao-4,6,18.0,0.6666666666666666,200.0,False,0.6666666666666666
+56,double_pendulum,HNN,Tao-4,10,30.0,0.4,200.0,False,0.4
+57,double_pendulum,HNN,Tao-4,16,48.0,0.25,200.0,False,0.25
+58,double_pendulum,HNN,Tao-4,25,75.0,0.16,200.0,False,0.16
+59,double_pendulum,HNN,Tao-4,40,120.0,0.1,200.0,False,0.1
+60,henon_heiles,HNN,GL-2,6,5.4184,0.0,1000.0,False,0.0
+61,henon_heiles,HNN,GL-2,10,45.965920000000004,0.0,1000.0,False,0.0
+62,henon_heiles,HNN,GL-2,16,30.13192,2.5,1000.0,False,2.5
+63,henon_heiles,HNN,GL-2,25,30.40128,inf,1000.0,True,1000.0
+64,henon_heiles,HNN,GL-2,40,36.098400000000005,inf,1000.0,True,1000.0
+65,henon_heiles,HNN,J-O-2,6,5.3604,0.0,1000.0,False,0.0
+66,henon_heiles,HNN,J-O-2,10,9.0588,0.0,1000.0,False,0.0
+67,henon_heiles,HNN,J-O-2,16,28.216800000000003,0.0,1000.0,False,0.0
+68,henon_heiles,HNN,J-O-2,25,94.33200000000001,0.0,1000.0,False,0.0
+69,henon_heiles,HNN,J-O-2,40,54.076800000000006,0.675219446320054,1000.0,False,0.675219446320054
+70,henon_heiles,HNN,Midpoint,6,3.3515,0.0,1000.0,False,0.0
+71,henon_heiles,HNN,Midpoint,10,40.442,0.0,1000.0,False,0.0
+72,henon_heiles,HNN,Midpoint,16,25.325,0.7501875468867217,1000.0,False,0.7501875468867217
+73,henon_heiles,HNN,Midpoint,25,25.078,1.9203072491598656,1000.0,False,1.9203072491598656
+74,henon_heiles,HNN,Midpoint,40,29.449,294.3294329432943,1000.0,False,294.3294329432943
+75,henon_heiles,HNN,Pihajoki (mean),6,6.0,0.6666666666666666,1000.0,False,0.6666666666666666
+76,henon_heiles,HNN,Pihajoki (mean),10,10.0,0.8,1000.0,False,0.8
+77,henon_heiles,HNN,Pihajoki (mean),16,16.0,1.25,1000.0,False,1.25
+78,henon_heiles,HNN,Pihajoki (mean),25,25.0,1.6,1000.0,False,1.6
+79,henon_heiles,HNN,Pihajoki (mean),40,40.0,inf,1000.0,True,1000.0
+80,henon_heiles,HNN,RK4,6,6.0,1.3333333333333333,1000.0,False,1.3333333333333333
+81,henon_heiles,HNN,RK4,10,10.0,7.6000000000000005,1000.0,False,7.6000000000000005
+82,henon_heiles,HNN,RK4,16,16.0,85.5,1000.0,False,85.5
+83,henon_heiles,HNN,RK4,25,25.0,673.44,1000.0,False,673.44
+84,henon_heiles,HNN,RK4,40,40.0,inf,1000.0,True,1000.0
+85,henon_heiles,HNN,Tao-4,6,6.0,2.0,1000.0,False,2.0
+86,henon_heiles,HNN,Tao-4,10,9.996,1.2004801920768307,1000.0,False,1.2004801920768307
+87,henon_heiles,HNN,Tao-4,16,15.996,0.7501875468867217,1000.0,False,0.7501875468867217
+88,henon_heiles,HNN,Tao-4,25,24.996,0.9601536245799328,1000.0,False,0.9601536245799328
+89,henon_heiles,HNN,Tao-4,40,39.996,inf,1000.0,True,1000.0

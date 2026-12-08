@@ -1,0 +1,3 @@
+system,source,horizon,Pihajoki (mean),Tao-4,J-O-2,Midpoint,GL-2,RK4
+coupled_oscillators,HNN,100.0,80.0,80.016,67.5792,30.854,36.92,40.0
+henon_heiles,HNN,100.0,40.0,39.984,56.3136,43.21,30.010240000000003,20.0

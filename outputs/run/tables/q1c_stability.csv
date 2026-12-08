@@ -1,0 +1,337 @@
+,system,source,h_rel,method,status,iters,e_rel
+0,henon_heiles,true,0.1,Pihajoki (copy 1),ok,,0.02207542816321737
+1,henon_heiles,true,0.1,Pihajoki (mean),ok,,0.0015484085351513508
+2,henon_heiles,true,0.1,Tao-2,ok,,0.005835434382801392
+3,henon_heiles,true,0.1,Tao-4,ok,,0.00020200303543150874
+4,henon_heiles,true,0.1,J-O-2,ok,7.0,0.005729728358513841
+5,henon_heiles,true,0.1,Midpoint,ok,10.0,0.01139065195559292
+6,henon_heiles,true,0.1,GL-2,ok,9.0,2.585581099507226e-06
+7,henon_heiles,true,0.1,RK4,ok,,1.4327213365753424e-05
+8,henon_heiles,true,0.2,Pihajoki (copy 1),ok,,0.04335638170294505
+9,henon_heiles,true,0.2,Pihajoki (mean),ok,,0.00619354171493363
+10,henon_heiles,true,0.2,Tao-2,ok,,0.023474208098903916
+11,henon_heiles,true,0.2,Tao-4,ok,,0.003199351277911421
+12,henon_heiles,true,0.2,J-O-2,ok,10.0,0.023194085810623984
+13,henon_heiles,true,0.2,Midpoint,ok,13.106666666666667,0.04528019805049828
+14,henon_heiles,true,0.2,GL-2,ok,11.0,4.1234125560637305e-05
+15,henon_heiles,true,0.2,RK4,ok,,0.0002324346133401328
+16,henon_heiles,true,0.4,Pihajoki (copy 1),ok,,0.08592900409760475
+17,henon_heiles,true,0.4,Pihajoki (mean),ok,,0.024821337997894724
+18,henon_heiles,true,0.4,Tao-2,ok,,0.09607512790326915
+19,henon_heiles,true,0.4,Tao-4,ok,,0.04920899353682765
+20,henon_heiles,true,0.4,J-O-2,ok,16.84,0.09720255084331283
+21,henon_heiles,true,0.4,Midpoint,ok,19.88,0.17626204335809473
+22,henon_heiles,true,0.4,GL-2,ok,15.0,0.0006511501133336364
+23,henon_heiles,true,0.4,RK4,ok,,0.003806829514302575
+24,henon_heiles,true,0.8,Pihajoki (copy 1),ok,,0.18368828365063686
+25,henon_heiles,true,0.8,Pihajoki (mean),ok,,0.09872750522908973
+26,henon_heiles,true,0.8,Tao-2,ok,,0.40896411527244975
+27,henon_heiles,true,0.8,Tao-4,ok,,0.6076617587271147
+28,henon_heiles,true,0.8,J-O-2,ok,37.94736842105263,0.44214851867421556
+29,henon_heiles,true,0.8,Midpoint,ok,39.55263157894737,0.6009514299686536
+30,henon_heiles,true,0.8,GL-2,ok,22.763157894736842,0.009390370385772919
+31,henon_heiles,true,0.8,RK4,ok,,0.05570098302370328
+32,henon_heiles,true,1.2,Pihajoki (copy 1),ok,,0.3411879595662352
+33,henon_heiles,true,1.2,Pihajoki (mean),ok,,0.2569743229498186
+34,henon_heiles,true,1.2,Tao-2,nonfinite,,
+35,henon_heiles,true,1.2,Tao-4,ok,,1.2090511240286987
+36,henon_heiles,true,1.2,J-O-2,solver_not_converged,99.92,
+37,henon_heiles,true,1.2,Midpoint,solver_not_converged,95.96,
+38,henon_heiles,true,1.2,GL-2,ok,34.24,0.045741875400397515
+39,henon_heiles,true,1.2,RK4,ok,,0.25282268331113356
+40,henon_heiles,true,1.6,Pihajoki (copy 1),ok,,0.6101891485288871
+41,henon_heiles,true,1.6,Pihajoki (mean),ok,,0.5363815908669384
+42,henon_heiles,true,1.6,Tao-2,nonfinite,,
+43,henon_heiles,true,1.6,Tao-4,nonfinite,,
+44,henon_heiles,true,1.6,J-O-2,nonfinite,100.0,
+45,henon_heiles,true,1.6,Midpoint,nonfinite,100.0,
+46,henon_heiles,true,1.6,GL-2,ok,51.578947368421055,0.12222785917203896
+47,henon_heiles,true,1.6,RK4,ok,,0.4782749821470848
+48,henon_heiles,true,2.4,Pihajoki (copy 1),nonfinite,,
+49,henon_heiles,true,2.4,Pihajoki (mean),nonfinite,,
+50,henon_heiles,true,2.4,Tao-2,nonfinite,,
+51,henon_heiles,true,2.4,Tao-4,nonfinite,,
+52,henon_heiles,true,2.4,J-O-2,nonfinite,100.0,
+53,henon_heiles,true,2.4,Midpoint,nonfinite,100.0,
+54,henon_heiles,true,2.4,GL-2,solver_not_converged,100.0,
+55,henon_heiles,true,2.4,RK4,nonfinite,,
+56,henon_heiles,HNN,0.1,Pihajoki (copy 1),ok,,0.02206991433630503
+57,henon_heiles,HNN,0.1,Pihajoki (mean),ok,,0.0015455241784335366
+58,henon_heiles,HNN,0.1,Tao-2,ok,,0.00586164918271017
+59,henon_heiles,HNN,0.1,Tao-4,ok,,0.00020325970729559155
+60,henon_heiles,HNN,0.1,J-O-2,ok,7.0,0.0057563801483930584
+61,henon_heiles,HNN,0.1,Midpoint,ok,10.0,0.011443456800247272
+62,henon_heiles,HNN,0.1,GL-2,ok,9.0,2.6019749635249493e-06
+63,henon_heiles,HNN,0.1,RK4,ok,,1.4546107048641418e-05
+64,henon_heiles,HNN,0.2,Pihajoki (copy 1),ok,,0.043349181464240334
+65,henon_heiles,HNN,0.2,Pihajoki (mean),ok,,0.006182462775413475
+66,henon_heiles,HNN,0.2,Tao-2,ok,,0.02358019427827349
+67,henon_heiles,HNN,0.2,Tao-4,ok,,0.0032191451469953908
+68,henon_heiles,HNN,0.2,J-O-2,ok,10.0,0.02330265163317248
+69,henon_heiles,HNN,0.2,Midpoint,ok,13.113333333333333,0.0454892569051111
+70,henon_heiles,HNN,0.2,GL-2,ok,11.0,4.1495992313502224e-05
+71,henon_heiles,HNN,0.2,RK4,ok,,0.00023668694822625934
+72,henon_heiles,HNN,0.4,Pihajoki (copy 1),ok,,0.08588394394799247
+73,henon_heiles,HNN,0.4,Pihajoki (mean),ok,,0.02477848548914465
+74,henon_heiles,HNN,0.4,Tao-2,ok,,0.09651543525289817
+75,henon_heiles,HNN,0.4,Tao-4,ok,,0.049506845272118655
+76,henon_heiles,HNN,0.4,J-O-2,ok,16.826666666666668,0.09766727813569352
+77,henon_heiles,HNN,0.4,Midpoint,ok,19.866666666666667,0.1770573716245332
+78,henon_heiles,HNN,0.4,GL-2,ok,15.0,0.0006553097781495729
+79,henon_heiles,HNN,0.4,RK4,ok,,0.0038906274206050298
+80,henon_heiles,HNN,0.8,Pihajoki (copy 1),ok,,0.18304655033945522
+81,henon_heiles,HNN,0.8,Pihajoki (mean),ok,,0.09829974104361437
+82,henon_heiles,HNN,0.8,Tao-2,ok,,0.4108381795872618
+83,henon_heiles,HNN,0.8,Tao-4,ok,,0.6098964409887928
+84,henon_heiles,HNN,0.8,J-O-2,ok,37.86842105263158,0.444297753635819
+85,henon_heiles,HNN,0.8,Midpoint,ok,39.5,0.6032515904733495
+86,henon_heiles,HNN,0.8,GL-2,ok,22.763157894736842,0.009446991000944677
+87,henon_heiles,HNN,0.8,RK4,ok,,0.056895887769806225
+88,henon_heiles,HNN,1.2,Pihajoki (copy 1),ok,,0.33742877316238046
+89,henon_heiles,HNN,1.2,Pihajoki (mean),ok,,0.2585120102642305
+90,henon_heiles,HNN,1.2,Tao-2,ok,,1.188559202415637
+91,henon_heiles,HNN,1.2,Tao-4,ok,,1.1838307312927054
+92,henon_heiles,HNN,1.2,J-O-2,solver_not_converged,99.88,
+93,henon_heiles,HNN,1.2,Midpoint,solver_not_converged,95.96,
+94,henon_heiles,HNN,1.2,GL-2,ok,34.16,0.04607519418259008
+95,henon_heiles,HNN,1.2,RK4,ok,,0.2539966461509652
+96,henon_heiles,HNN,1.6,Pihajoki (copy 1),ok,,0.5849240433381985
+97,henon_heiles,HNN,1.6,Pihajoki (mean),ok,,0.5132674996009059
+98,henon_heiles,HNN,1.6,Tao-2,ok,,4.291574900763665
+99,henon_heiles,HNN,1.6,Tao-4,ok,,4.86644669173281
+100,henon_heiles,HNN,1.6,J-O-2,solver_not_converged,93.05263157894737,
+101,henon_heiles,HNN,1.6,Midpoint,solver_not_converged,100.0,
+102,henon_heiles,HNN,1.6,GL-2,ok,51.526315789473685,0.12322347082231666
+103,henon_heiles,HNN,1.6,RK4,ok,,0.47713751948720695
+104,henon_heiles,HNN,2.4,Pihajoki (copy 1),ok,,1.7440374944171941
+105,henon_heiles,HNN,2.4,Pihajoki (mean),ok,,1.5473000970216335
+106,henon_heiles,HNN,2.4,Tao-2,ok,,7.607773468250848
+107,henon_heiles,HNN,2.4,Tao-4,ok,,7.049847634471612
+108,henon_heiles,HNN,2.4,J-O-2,solver_not_converged,85.15384615384616,
+109,henon_heiles,HNN,2.4,Midpoint,solver_not_converged,75.15384615384616,
+110,henon_heiles,HNN,2.4,GL-2,solver_not_converged,100.0,
+111,henon_heiles,HNN,2.4,RK4,ok,,0.8335458476863941
+112,double_pendulum,true,0.1,Pihajoki (copy 1),ok,,0.045135326772494974
+113,double_pendulum,true,0.1,Pihajoki (mean),ok,,0.007397454918551288
+114,double_pendulum,true,0.1,Tao-2,ok,,0.007684334529519014
+115,double_pendulum,true,0.1,Tao-4,ok,,0.006480063718777296
+116,double_pendulum,true,0.1,J-O-2,ok,8.81,0.0046597768013519805
+117,double_pendulum,true,0.1,Midpoint,ok,11.43,0.009399446598313526
+118,double_pendulum,true,0.1,GL-2,ok,9.976666666666667,1.5196662392887678e-05
+119,double_pendulum,true,0.1,RK4,ok,,6.418302954537876e-05
+120,double_pendulum,true,0.2,Pihajoki (copy 1),ok,,0.09969683794917127
+121,double_pendulum,true,0.2,Pihajoki (mean),ok,,0.0295520643333345
+122,double_pendulum,true,0.2,Tao-2,nonfinite,,
+123,double_pendulum,true,0.2,Tao-4,nonfinite,,
+124,double_pendulum,true,0.2,J-O-2,ok,13.306666666666667,0.0184301855098195
+125,double_pendulum,true,0.2,Midpoint,ok,16.186666666666667,0.03722055368497995
+126,double_pendulum,true,0.2,GL-2,ok,12.166666666666666,0.00020219777210363568
+127,double_pendulum,true,0.2,RK4,ok,,0.002111042376486093
+128,double_pendulum,true,0.4,Pihajoki (copy 1),ok,,0.23782128319333415
+129,double_pendulum,true,0.4,Pihajoki (mean),ok,,0.1113781517075911
+130,double_pendulum,true,0.4,Tao-2,nonfinite,,
+131,double_pendulum,true,0.4,Tao-4,nonfinite,,
+132,double_pendulum,true,0.4,J-O-2,ok,25.026666666666667,0.07782802445849503
+133,double_pendulum,true,0.4,Midpoint,ok,27.786666666666665,0.13710178933350675
+134,double_pendulum,true,0.4,GL-2,ok,17.613333333333333,0.004162727069962535
+135,double_pendulum,true,0.4,RK4,ok,,0.03887147939944904
+136,double_pendulum,true,0.8,Pihajoki (copy 1),ok,,0.48062872120812883
+137,double_pendulum,true,0.8,Pihajoki (mean),ok,,0.22089519220049278
+138,double_pendulum,true,0.8,Tao-2,nonfinite,,
+139,double_pendulum,true,0.8,Tao-4,nonfinite,,
+140,double_pendulum,true,0.8,J-O-2,nonfinite,99.3157894736842,
+141,double_pendulum,true,0.8,Midpoint,nonfinite,98.86842105263158,
+142,double_pendulum,true,0.8,GL-2,solver_not_converged,38.89473684210526,
+143,double_pendulum,true,0.8,RK4,ok,,0.2849738425973147
+144,double_pendulum,true,1.2,Pihajoki (copy 1),nonfinite,,
+145,double_pendulum,true,1.2,Pihajoki (mean),nonfinite,,
+146,double_pendulum,true,1.2,Tao-2,nonfinite,,
+147,double_pendulum,true,1.2,Tao-4,nonfinite,,
+148,double_pendulum,true,1.2,J-O-2,nonfinite,100.0,
+149,double_pendulum,true,1.2,Midpoint,nonfinite,100.0,
+150,double_pendulum,true,1.2,GL-2,nonfinite,91.44,
+151,double_pendulum,true,1.2,RK4,ok,,0.37478309620613526
+152,double_pendulum,true,1.6,Pihajoki (copy 1),nonfinite,,
+153,double_pendulum,true,1.6,Pihajoki (mean),nonfinite,,
+154,double_pendulum,true,1.6,Tao-2,nonfinite,,
+155,double_pendulum,true,1.6,Tao-4,nonfinite,,
+156,double_pendulum,true,1.6,J-O-2,nonfinite,100.0,
+157,double_pendulum,true,1.6,Midpoint,nonfinite,100.0,
+158,double_pendulum,true,1.6,GL-2,nonfinite,100.0,
+159,double_pendulum,true,1.6,RK4,ok,,0.5409231498356092
+160,double_pendulum,true,2.4,Pihajoki (copy 1),nonfinite,,
+161,double_pendulum,true,2.4,Pihajoki (mean),nonfinite,,
+162,double_pendulum,true,2.4,Tao-2,nonfinite,,
+163,double_pendulum,true,2.4,Tao-4,nonfinite,,
+164,double_pendulum,true,2.4,J-O-2,nonfinite,100.0,
+165,double_pendulum,true,2.4,Midpoint,nonfinite,100.0,
+166,double_pendulum,true,2.4,GL-2,nonfinite,100.0,
+167,double_pendulum,true,2.4,RK4,nonfinite,,
+168,double_pendulum,HNN,0.1,Pihajoki (copy 1),ok,,0.04498860417719133
+169,double_pendulum,HNN,0.1,Pihajoki (mean),ok,,0.007336689692637548
+170,double_pendulum,HNN,0.1,Tao-2,ok,,0.007682801809832726
+171,double_pendulum,HNN,0.1,Tao-4,ok,,0.006470460276633231
+172,double_pendulum,HNN,0.1,J-O-2,ok,8.806666666666667,0.0046555298507887895
+173,double_pendulum,HNN,0.1,Midpoint,ok,11.43,0.00938926563311479
+174,double_pendulum,HNN,0.1,GL-2,ok,9.986666666666666,1.51891472566392e-05
+175,double_pendulum,HNN,0.1,RK4,ok,,6.492151688890118e-05
+176,double_pendulum,HNN,0.2,Pihajoki (copy 1),ok,,0.09939895706386581
+177,double_pendulum,HNN,0.2,Pihajoki (mean),ok,,0.02935361802099254
+178,double_pendulum,HNN,0.2,Tao-2,ok,,1.235670519111466
+179,double_pendulum,HNN,0.2,Tao-4,ok,,1.4745100449908064
+180,double_pendulum,HNN,0.2,J-O-2,ok,13.306666666666667,0.018404525053955772
+181,double_pendulum,HNN,0.2,Midpoint,ok,16.19333333333333,0.03740354456371648
+182,double_pendulum,HNN,0.2,GL-2,ok,12.166666666666666,0.0002505160805241962
+183,double_pendulum,HNN,0.2,RK4,ok,,0.0020700624257708484
+184,double_pendulum,HNN,0.4,Pihajoki (copy 1),ok,,0.2382882659740083
+185,double_pendulum,HNN,0.4,Pihajoki (mean),ok,,0.11236922588020945
+186,double_pendulum,HNN,0.4,Tao-2,ok,,1.4885216301284894
+187,double_pendulum,HNN,0.4,Tao-4,ok,,1.7743347410819188
+188,double_pendulum,HNN,0.4,J-O-2,ok,25.0,0.07719233671519224
+189,double_pendulum,HNN,0.4,Midpoint,ok,27.746666666666666,0.13863002522516768
+190,double_pendulum,HNN,0.4,GL-2,ok,17.586666666666666,0.0037121599005171904
+191,double_pendulum,HNN,0.4,RK4,ok,,0.03763582542860557
+192,double_pendulum,HNN,0.8,Pihajoki (copy 1),ok,,0.4641046615663486
+193,double_pendulum,HNN,0.8,Pihajoki (mean),ok,,0.2555685346655295
+194,double_pendulum,HNN,0.8,Tao-2,ok,,1.6964766374169875
+195,double_pendulum,HNN,0.8,Tao-4,ok,,2.0271453581835535
+196,double_pendulum,HNN,0.8,J-O-2,solver_not_converged,97.47368421052632,
+197,double_pendulum,HNN,0.8,Midpoint,solver_not_converged,93.78947368421052,
+198,double_pendulum,HNN,0.8,GL-2,ok,32.71052631578947,0.032662624540124995
+199,double_pendulum,HNN,0.8,RK4,ok,,0.2853922413702534
+200,double_pendulum,HNN,1.2,Pihajoki (copy 1),ok,,0.6990062748655769
+201,double_pendulum,HNN,1.2,Pihajoki (mean),ok,,0.46816988523326086
+202,double_pendulum,HNN,1.2,Tao-2,ok,,2.5336263602470295
+203,double_pendulum,HNN,1.2,Tao-4,ok,,2.7093852010839843
+204,double_pendulum,HNN,1.2,J-O-2,solver_not_converged,98.76,
+205,double_pendulum,HNN,1.2,Midpoint,solver_not_converged,92.52,
+206,double_pendulum,HNN,1.2,GL-2,solver_not_converged,78.8,
+207,double_pendulum,HNN,1.2,RK4,ok,,0.37519350365190834
+208,double_pendulum,HNN,1.6,Pihajoki (copy 1),ok,,1.5836704608944878
+209,double_pendulum,HNN,1.6,Pihajoki (mean),ok,,1.5202673722275415
+210,double_pendulum,HNN,1.6,Tao-2,ok,,2.3077782806657936
+211,double_pendulum,HNN,1.6,Tao-4,ok,,3.140817772036152
+212,double_pendulum,HNN,1.6,J-O-2,solver_not_converged,94.0,
+213,double_pendulum,HNN,1.6,Midpoint,solver_not_converged,59.31578947368421,
+214,double_pendulum,HNN,1.6,GL-2,solver_not_converged,100.0,
+215,double_pendulum,HNN,1.6,RK4,ok,,0.5064917727994376
+216,double_pendulum,HNN,2.4,Pihajoki (copy 1),ok,,3.637353282630509
+217,double_pendulum,HNN,2.4,Pihajoki (mean),ok,,3.4863717348195067
+218,double_pendulum,HNN,2.4,Tao-2,ok,,3.6799808980980617
+219,double_pendulum,HNN,2.4,Tao-4,ok,,4.52624125792033
+220,double_pendulum,HNN,2.4,J-O-2,solver_not_converged,74.0,
+221,double_pendulum,HNN,2.4,Midpoint,solver_not_converged,66.3076923076923,
+222,double_pendulum,HNN,2.4,GL-2,solver_not_converged,95.84615384615384,
+223,double_pendulum,HNN,2.4,RK4,ok,,2.3031846094249544
+224,coupled_oscillators,true,0.1,Pihajoki (copy 1),ok,,0.030997473820361363
+225,coupled_oscillators,true,0.1,Pihajoki (mean),ok,,0.002885881319398794
+226,coupled_oscillators,true,0.1,Tao-2,ok,,0.01107351155982529
+227,coupled_oscillators,true,0.1,Tao-4,ok,,0.00033329076022659845
+228,coupled_oscillators,true,0.1,J-O-2,ok,7.0,0.011010835719144426
+229,coupled_oscillators,true,0.1,Midpoint,ok,10.0,0.02186509025504809
+230,coupled_oscillators,true,0.1,GL-2,ok,9.0,5.731924359640995e-06
+231,coupled_oscillators,true,0.1,RK4,ok,,3.440255281961694e-05
+232,coupled_oscillators,true,0.2,Pihajoki (copy 1),ok,,0.0607179495447457
+233,coupled_oscillators,true,0.2,Pihajoki (mean),ok,,0.011569147799021065
+234,coupled_oscillators,true,0.2,Tao-2,ok,,0.044503518137177685
+235,coupled_oscillators,true,0.2,Tao-4,ok,,0.005352436736761246
+236,coupled_oscillators,true,0.2,J-O-2,ok,11.0,0.04465921512590006
+237,coupled_oscillators,true,0.2,Midpoint,ok,13.555555555555555,0.08675488841013727
+238,coupled_oscillators,true,0.2,GL-2,ok,11.0,9.146592573971879e-05
+239,coupled_oscillators,true,0.2,RK4,ok,,0.0005499828335450672
+240,coupled_oscillators,true,0.4,Pihajoki (copy 1),ok,,0.12019781289607617
+241,coupled_oscillators,true,0.4,Pihajoki (mean),ok,,0.046671266339491396
+242,coupled_oscillators,true,0.4,Tao-2,ok,,0.1806617668519998
+243,coupled_oscillators,true,0.4,Tao-4,ok,,0.08702568237980668
+244,coupled_oscillators,true,0.4,J-O-2,ok,17.655555555555555,0.18783601606431563
+245,coupled_oscillators,true,0.4,Midpoint,ok,20.07777777777778,0.3318226451217836
+246,coupled_oscillators,true,0.4,GL-2,ok,15.0,0.0014467765453206208
+247,coupled_oscillators,true,0.4,RK4,ok,,0.008744451384004221
+248,coupled_oscillators,true,0.8,Pihajoki (copy 1),ok,,0.26646692023547813
+249,coupled_oscillators,true,0.8,Pihajoki (mean),ok,,0.19241964806613487
+250,coupled_oscillators,true,0.8,Tao-2,ok,,0.7099867476051462
+251,coupled_oscillators,true,0.8,Tao-4,ok,,0.9524590234095284
+252,coupled_oscillators,true,0.8,J-O-2,ok,40.0,0.8021908787971939
+253,coupled_oscillators,true,0.8,Midpoint,ok,41.8,0.9803694112243266
+254,coupled_oscillators,true,0.8,GL-2,ok,23.0,0.02204657374761477
+255,coupled_oscillators,true,0.8,RK4,ok,,0.12474308739523662
+256,coupled_oscillators,true,1.2,Pihajoki (copy 1),ok,,0.5025453487974331
+257,coupled_oscillators,true,1.2,Pihajoki (mean),ok,,0.44814368658077347
+258,coupled_oscillators,true,1.2,Tao-2,ok,,1.0991693506877467
+259,coupled_oscillators,true,1.2,Tao-4,ok,,17624.685860877613
+260,coupled_oscillators,true,1.2,J-O-2,solver_not_converged,100.0,
+261,coupled_oscillators,true,1.2,Midpoint,solver_not_converged,100.0,
+262,coupled_oscillators,true,1.2,GL-2,ok,35.0,0.10260602632780504
+263,coupled_oscillators,true,1.2,RK4,ok,,0.395396091304913
+264,coupled_oscillators,true,1.6,Pihajoki (copy 1),ok,,0.8417766375130403
+265,coupled_oscillators,true,1.6,Pihajoki (mean),ok,,0.7778349243683119
+266,coupled_oscillators,true,1.6,Tao-2,ok,,537278.418778331
+267,coupled_oscillators,true,1.6,Tao-4,ok,,7.965479144902548e+19
+268,coupled_oscillators,true,1.6,J-O-2,solver_not_converged,100.0,
+269,coupled_oscillators,true,1.6,Midpoint,solver_not_converged,100.0,
+270,coupled_oscillators,true,1.6,GL-2,ok,53.0,0.262623849725234
+271,coupled_oscillators,true,1.6,RK4,ok,,0.6219352925755807
+272,coupled_oscillators,true,2.4,Pihajoki (copy 1),ok,,2.105257354209844
+273,coupled_oscillators,true,2.4,Pihajoki (mean),ok,,1.5754692354386584
+274,coupled_oscillators,true,2.4,Tao-2,ok,,290417892273.2685
+275,coupled_oscillators,true,2.4,Tao-4,ok,,1.3124401148054255e+26
+276,coupled_oscillators,true,2.4,J-O-2,nonfinite,100.0,
+277,coupled_oscillators,true,2.4,Midpoint,solver_not_converged,100.0,
+278,coupled_oscillators,true,2.4,GL-2,solver_not_converged,100.0,
+279,coupled_oscillators,true,2.4,RK4,ok,,5075.467457725188
+280,coupled_oscillators,HNN,0.1,Pihajoki (copy 1),ok,,0.030859592771660994
+281,coupled_oscillators,HNN,0.1,Pihajoki (mean),ok,,0.002850386811327019
+282,coupled_oscillators,HNN,0.1,Tao-2,ok,,0.01105958085491793
+283,coupled_oscillators,HNN,0.1,Tao-4,ok,,0.0003319390263951269
+284,coupled_oscillators,HNN,0.1,J-O-2,ok,7.0,0.010997886734445952
+285,coupled_oscillators,HNN,0.1,Midpoint,ok,10.0,0.021840521702105077
+286,coupled_oscillators,HNN,0.1,GL-2,ok,9.0,5.725460226470506e-06
+287,coupled_oscillators,HNN,0.1,RK4,ok,,3.4455530635121314e-05
+288,coupled_oscillators,HNN,0.2,Pihajoki (copy 1),ok,,0.06043276252134941
+289,coupled_oscillators,HNN,0.2,Pihajoki (mean),ok,,0.01142762393695668
+290,coupled_oscillators,HNN,0.2,Tao-2,ok,,0.04444442661776663
+291,coupled_oscillators,HNN,0.2,Tao-4,ok,,0.005330249119263898
+292,coupled_oscillators,HNN,0.2,J-O-2,ok,11.0,0.04460331265183518
+293,coupled_oscillators,HNN,0.2,Midpoint,ok,13.572222222222223,0.08666452936287429
+294,coupled_oscillators,HNN,0.2,GL-2,ok,11.0,9.136265869806152e-05
+295,coupled_oscillators,HNN,0.2,RK4,ok,,0.0005499718717559993
+296,coupled_oscillators,HNN,0.4,Pihajoki (copy 1),ok,,0.11956731346500703
+297,coupled_oscillators,HNN,0.4,Pihajoki (mean),ok,,0.046115274768499984
+298,coupled_oscillators,HNN,0.4,Tao-2,ok,,0.18037112366193847
+299,coupled_oscillators,HNN,0.4,Tao-4,ok,,0.08665115750617271
+300,coupled_oscillators,HNN,0.4,J-O-2,ok,17.644444444444446,0.1875435208856437
+301,coupled_oscillators,HNN,0.4,Midpoint,ok,20.033333333333335,0.3315787135229519
+302,coupled_oscillators,HNN,0.4,GL-2,ok,15.0,0.0014451660774085062
+303,coupled_oscillators,HNN,0.4,RK4,ok,,0.008724792232905893
+304,coupled_oscillators,HNN,0.8,Pihajoki (copy 1),ok,,0.2647692868390349
+305,coupled_oscillators,HNN,0.8,Pihajoki (mean),ok,,0.1906009054726732
+306,coupled_oscillators,HNN,0.8,Tao-2,ok,,0.7081924267783369
+307,coupled_oscillators,HNN,0.8,Tao-4,ok,,0.9560458805335694
+308,coupled_oscillators,HNN,0.8,J-O-2,ok,39.955555555555556,0.7999604085913914
+309,coupled_oscillators,HNN,0.8,Midpoint,ok,41.77777777777778,0.9799991913108899
+310,coupled_oscillators,HNN,0.8,GL-2,ok,23.0,0.022034497797885376
+311,coupled_oscillators,HNN,0.8,RK4,ok,,0.12479393054273091
+312,coupled_oscillators,HNN,1.2,Pihajoki (copy 1),ok,,0.5016887683203964
+313,coupled_oscillators,HNN,1.2,Pihajoki (mean),ok,,0.447469160805924
+314,coupled_oscillators,HNN,1.2,Tao-2,ok,,1.095261517392325
+315,coupled_oscillators,HNN,1.2,Tao-4,ok,,4.537781216197481
+316,coupled_oscillators,HNN,1.2,J-O-2,solver_not_converged,100.0,
+317,coupled_oscillators,HNN,1.2,Midpoint,solver_not_converged,100.0,
+318,coupled_oscillators,HNN,1.2,GL-2,ok,35.0,0.10273211609079347
+319,coupled_oscillators,HNN,1.2,RK4,ok,,0.39698431625817154
+320,coupled_oscillators,HNN,1.6,Pihajoki (copy 1),ok,,0.8643924396398419
+321,coupled_oscillators,HNN,1.6,Pihajoki (mean),ok,,0.7995994488932959
+322,coupled_oscillators,HNN,1.6,Tao-2,ok,,5.163147826194421
+323,coupled_oscillators,HNN,1.6,Tao-4,ok,,6.083261588158454
+324,coupled_oscillators,HNN,1.6,J-O-2,solver_not_converged,94.17391304347827,
+325,coupled_oscillators,HNN,1.6,Midpoint,solver_not_converged,29.73913043478261,
+326,coupled_oscillators,HNN,1.6,GL-2,ok,53.0,0.26270754320984735
+327,coupled_oscillators,HNN,1.6,RK4,ok,,0.6236455573311473
+328,coupled_oscillators,HNN,2.4,Pihajoki (copy 1),ok,,4.674351941490325
+329,coupled_oscillators,HNN,2.4,Pihajoki (mean),ok,,5.385400951492433
+330,coupled_oscillators,HNN,2.4,Tao-2,ok,,7.1508030661008615
+331,coupled_oscillators,HNN,2.4,Tao-4,ok,,8.484123306693364
+332,coupled_oscillators,HNN,2.4,J-O-2,solver_not_converged,94.13333333333334,
+333,coupled_oscillators,HNN,2.4,Midpoint,solver_not_converged,57.93333333333333,
+334,coupled_oscillators,HNN,2.4,GL-2,solver_not_converged,100.0,
+335,coupled_oscillators,HNN,2.4,RK4,ok,,5.087227419408454

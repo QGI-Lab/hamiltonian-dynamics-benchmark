@@ -1,0 +1,82 @@
+system,model,method,order,evals_per_step,ms_per_step,iters
+coupled_oscillators,GeoHNN,GL-2,4,21.0,96.22953519998798,10.0
+coupled_oscillators,GeoHNN,J-O-2,2,30.0,137.6488402791741,9.0
+coupled_oscillators,GeoHNN,J-O-4,4,105.0,480.23268212083775,6.0
+coupled_oscillators,GeoHNN,Midpoint,2,13.0,60.29344357081451,12.0
+coupled_oscillators,GeoHNN,Pihajoki (copy 1),2,4.0,18.63086889167486,
+coupled_oscillators,GeoHNN,Pihajoki (mean),2,4.0,18.63086889167486,
+coupled_oscillators,GeoHNN,RK4,4,4.0,18.356192949977412,
+coupled_oscillators,GeoHNN,Tao-2,2,4.0,18.255352562482585,
+coupled_oscillators,GeoHNN,Tao-4,4,12.0,55.09115644166135,
+coupled_oscillators,HNN,GL-2,4,21.0,20.395305816661374,10.0
+coupled_oscillators,HNN,J-O-2,2,30.0,29.31712198749968,9.0
+coupled_oscillators,HNN,J-O-4,4,105.0,100.5812725500012,6.0
+coupled_oscillators,HNN,Midpoint,2,13.0,12.853017762487676,12.0
+coupled_oscillators,HNN,Pihajoki (copy 1),2,4.0,3.875866333328304,
+coupled_oscillators,HNN,Pihajoki (mean),2,4.0,3.875866333328304,
+coupled_oscillators,HNN,RK4,4,4.0,3.7231279333354905,
+coupled_oscillators,HNN,Tao-2,2,4.0,3.9485430916708233,
+coupled_oscillators,HNN,Tao-4,4,12.0,11.671757595831878,
+coupled_oscillators,true,GL-2,4,21.0,2.0741433083306524,10.0
+coupled_oscillators,true,J-O-2,2,30.0,3.056390862502667,9.0
+coupled_oscillators,true,J-O-4,4,105.0,9.913293162511158,6.0
+coupled_oscillators,true,Midpoint,2,13.0,1.5772511416647224,12.0
+coupled_oscillators,true,Pihajoki (copy 1),2,4.0,0.4476935083251495,
+coupled_oscillators,true,Pihajoki (mean),2,4.0,0.4476935083251495,
+coupled_oscillators,true,RK4,4,4.0,0.3960573999999421,
+coupled_oscillators,true,Tao-2,2,4.0,0.43549292082995333,
+coupled_oscillators,true,Tao-4,4,12.0,1.2918621624976367,
+double_pendulum,GeoHNN,GL-2,4,23.0,102.72652467499938,11.0
+double_pendulum,GeoHNN,J-O-2,2,36.0,159.99124681000467,11.0
+double_pendulum,GeoHNN,J-O-4,4,134.4,597.9774100600116,7.96
+double_pendulum,GeoHNN,Midpoint,2,14.79,66.85970172000452,13.79
+double_pendulum,GeoHNN,Pihajoki (copy 1),2,4.0,17.510745545005193,
+double_pendulum,GeoHNN,Pihajoki (mean),2,4.0,17.510745545005193,
+double_pendulum,GeoHNN,RK4,4,4.0,18.034618955007318,
+double_pendulum,GeoHNN,Tao-2,2,4.0,17.754320170006395,
+double_pendulum,GeoHNN,Tao-4,4,12.0,53.627206784994996,
+double_pendulum,HNN,GL-2,4,23.0,22.309741005001342,11.0
+double_pendulum,HNN,J-O-2,2,36.03,34.336816425002326,11.01
+double_pendulum,HNN,J-O-4,4,134.475,128.36746216000392,7.965
+double_pendulum,HNN,Midpoint,2,14.76,14.998528765008814,13.77
+double_pendulum,HNN,Pihajoki (copy 1),2,4.0,3.8818282849933894,
+double_pendulum,HNN,Pihajoki (mean),2,4.0,3.8818282849933894,
+double_pendulum,HNN,RK4,4,4.0,3.8177066549997107,
+double_pendulum,HNN,Tao-2,2,4.0,3.8366367449998506,
+double_pendulum,HNN,Tao-4,4,12.0,11.583972014996107,
+double_pendulum,true,GL-2,4,23.0,5.144581875001677,11.0
+double_pendulum,true,J-O-2,2,36.03,8.088653009999689,11.01
+double_pendulum,true,J-O-4,4,134.55,28.943738705002033,7.97
+double_pendulum,true,Midpoint,2,14.78,3.745531624999785,13.78
+double_pendulum,true,Pihajoki (copy 1),2,4.0,0.9827356250025332,
+double_pendulum,true,Pihajoki (mean),2,4.0,0.9827356250025332,
+double_pendulum,true,RK4,4,4.0,0.9993406200010213,
+double_pendulum,true,Tao-2,2,4.0,0.9775407449978957,
+double_pendulum,true,Tao-4,4,12.0,2.983262924999508,
+henon_heiles,GeoHNN,GL-2,4,19.491666666666667,86.35168186666533,9.2875
+henon_heiles,GeoHNN,J-O-2,2,27.0,118.99361399166726,8.0
+henon_heiles,GeoHNN,J-O-4,4,90.0,394.8226780874999,5.0
+henon_heiles,GeoHNN,Midpoint,2,12.0,54.069015287499646,11.0
+henon_heiles,GeoHNN,Pihajoki (copy 1),2,4.0,17.64156209999707,
+henon_heiles,GeoHNN,Pihajoki (mean),2,4.0,17.64156209999707,
+henon_heiles,GeoHNN,RK4,4,4.0,17.444090737497692,
+henon_heiles,GeoHNN,Tao-2,2,4.0,17.739308020833278,
+henon_heiles,GeoHNN,Tao-4,4,12.0,52.716597637500705,
+henon_heiles,HNN,GL-2,4,19.483333333333334,18.630120912500086,9.241666666666667
+henon_heiles,HNN,J-O-2,2,27.0,25.96212634999991,8.0
+henon_heiles,HNN,J-O-4,4,90.0,85.9215353625018,5.0
+henon_heiles,HNN,Midpoint,2,12.0,11.829247712500054,11.0
+henon_heiles,HNN,Pihajoki (copy 1),2,4.0,3.8660159041664124,
+henon_heiles,HNN,Pihajoki (mean),2,4.0,3.8660159041664124,
+henon_heiles,HNN,RK4,4,4.0,3.695957287499141,
+henon_heiles,HNN,Tao-2,2,4.0,3.8715071250000697,
+henon_heiles,HNN,Tao-4,4,12.0,11.599976920833418,
+henon_heiles,true,GL-2,4,19.583333333333332,1.3578769208332158,9.291666666666666
+henon_heiles,true,J-O-2,2,27.0,2.2105805249999833,8.0
+henon_heiles,true,J-O-4,4,90.0,5.944158858333519,5.0
+henon_heiles,true,Midpoint,2,12.0,1.0490312083334175,11.0
+henon_heiles,true,Pihajoki (copy 1),2,4.0,0.47942935416666427,
+henon_heiles,true,Pihajoki (mean),2,4.0,0.47942935416666427,
+henon_heiles,true,RK4,4,4.0,0.26248869166659955,
+henon_heiles,true,Tao-2,2,4.0,0.3187356291666295,
+henon_heiles,true,Tao-4,4,12.0,0.8992633583332577,

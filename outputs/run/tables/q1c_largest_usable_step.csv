@@ -1,0 +1,25 @@
+system,method,HNN,true
+coupled_oscillators,Pihajoki (copy 1),0.2,0.2
+coupled_oscillators,Pihajoki (mean),0.4,0.4
+coupled_oscillators,Tao-2,0.2,0.2
+coupled_oscillators,Tao-4,0.4,0.4
+coupled_oscillators,J-O-2,0.2,0.2
+coupled_oscillators,Midpoint,0.2,0.2
+coupled_oscillators,GL-2,0.8,0.8
+coupled_oscillators,RK4,0.4,0.4
+double_pendulum,Pihajoki (copy 1),0.2,0.2
+double_pendulum,Pihajoki (mean),0.2,0.2
+double_pendulum,Tao-2,0.1,0.1
+double_pendulum,Tao-4,0.1,0.1
+double_pendulum,J-O-2,0.4,0.4
+double_pendulum,Midpoint,0.2,0.2
+double_pendulum,GL-2,0.8,0.4
+double_pendulum,RK4,0.4,0.4
+henon_heiles,Pihajoki (copy 1),0.4,0.4
+henon_heiles,Pihajoki (mean),0.8,0.8
+henon_heiles,Tao-2,0.4,0.4
+henon_heiles,Tao-4,0.4,0.4
+henon_heiles,J-O-2,0.4,0.4
+henon_heiles,Midpoint,0.2,0.2
+henon_heiles,GL-2,1.2,1.2
+henon_heiles,RK4,0.8,0.8

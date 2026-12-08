@@ -1,0 +1,19 @@
+system,source,horizon,RK4,Midpoint,GL-2,Pihajoki (mean),Tao-4,J-O-2
+coupled_oscillators,HNN,20.0,,,,,,
+coupled_oscillators,HNN,66.66666666666667,,,,,,
+coupled_oscillators,HNN,100.0,30.0,30.7115,36.47696,48.0,,67.9764
+coupled_oscillators,HNN,200.0,,,,,,
+coupled_oscillators,HNN,333.3333333333333,30.0,30.7115,36.47696,48.0,,67.9764
+coupled_oscillators,HNN,1000.0,48.0,30.7115,36.47696,48.0,,67.9764
+double_pendulum,HNN,20.0,120.0,,,,,
+double_pendulum,HNN,66.66666666666667,120.0,,,,,
+double_pendulum,HNN,100.0,,,,,,
+double_pendulum,HNN,200.0,,,,,,
+double_pendulum,HNN,333.3333333333333,,,,,,
+double_pendulum,HNN,1000.0,,,,,,
+henon_heiles,HNN,20.0,,,,,,
+henon_heiles,HNN,66.66666666666667,,,,,,
+henon_heiles,HNN,100.0,25.0,29.449,30.40128,40.0,39.996,
+henon_heiles,HNN,200.0,,,,,,
+henon_heiles,HNN,333.3333333333333,25.0,,30.40128,40.0,39.996,
+henon_heiles,HNN,1000.0,40.0,,30.40128,40.0,39.996,
