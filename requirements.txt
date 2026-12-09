@@ -1,0 +1,17 @@
+# Core
+numpy
+scipy
+pandas
+matplotlib
+tqdm
+
+# Deep learning
+torch
+torchdiffeq
+
+# Riemannian optimization / manifolds (GitHub version, as used by the original GeoHNN notebooks)
+geoopt @ git+https://github.com/geoopt/geoopt.git
+
+# Notebooks
+jupyter
+ipykernel
